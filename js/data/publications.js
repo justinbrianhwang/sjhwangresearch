@@ -6,6 +6,15 @@
 const PUBLICATIONS = [
   {
     year: "2026",
+    title: "Robustness Analysis of Confidence-Based Adaptive Sensor Fusion: Implementation and In-Depth Evaluation on CARLA InterFuser",
+    authors: "Yunseok Choi, Sunjun Hwang",
+    venue: "Proceedings of KIIT Fall Conference, 2026 (Outstanding Paper Award, Silver Prize)",
+    type: "Conference",
+    status: "Accepted",
+    links: [],
+  },
+  {
+    year: "2026",
     title: "CI-FL: Cache-Inspired Federated Learning — Communication Reduction via Selective Update Forwarding",
     authors: "Sunjun Hwang, Dohyun Hwang, Raffaele Sassone",
     venue: "TrustFL-SIS 2026 @ IEEE ICDM 2026",

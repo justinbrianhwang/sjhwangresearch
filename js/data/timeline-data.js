@@ -17,6 +17,17 @@ const TIMELINE_EVENTS = [
     tags: ["Education", "Language Study", "ILSC", "Vancouver"],
   },
   {
+    date: "2026 Nov",
+    title: { en: "KIIT Outstanding Paper Award — Silver Prize (3rd)", ko: "KIIT 우수논문상 은상 수상 (3회차)", ja: "KIIT優秀論文賞 銀賞受賞（3回目）", es: "Premio KIIT artículo destacado — Medalla de plata (3ro)" },
+    description: {
+      en: "\"Robustness Analysis of Confidence-Based Adaptive Sensor Fusion: Implementation and In-Depth Evaluation on CARLA InterFuser\" (Yunseok Choi, Sunjun Hwang) was accepted to the 2026 KIIT Fall Conference and received the Silver Prize in the Undergraduate Paper Competition.",
+      ko: "「신뢰도 기반 적응적 센서 퓨전의 강건성 분석: CARLA InterFuser 기반 구현 및 심층 평가」(최윤석, 황선준) 논문이 2026년 한국정보기술학회 추계종합학술대회에 채택되어 대학생 논문경진대회 우수논문상 은상을 수상했습니다.",
+      ja: "「Robustness Analysis of Confidence-Based Adaptive Sensor Fusion: Implementation and In-Depth Evaluation on CARLA InterFuser」（Yunseok Choi、Sunjun Hwang）が2026年KIIT秋季学術大会に採択され、大学生論文コンテストで優秀論文賞（銀賞）を受賞しました。",
+      es: "\"Robustness Analysis of Confidence-Based Adaptive Sensor Fusion: Implementation and In-Depth Evaluation on CARLA InterFuser\" (Yunseok Choi, Sunjun Hwang) fue aceptado en la Conferencia de Otoño KIIT 2026 y recibió la Medalla de plata en el Concurso de artículos de pregrado."
+    },
+    tags: ["Award", "KIIT", "Publication", "Autonomous Driving", "Sensor Fusion"],
+  },
+  {
     date: "2026 Sep",
     title: { en: "IEEE ICDM 2026 Workshop Paper Accepted — CI-FL (Cache-Inspired FL)", ko: "IEEE ICDM 2026 워크숍 논문 채택 — CI-FL (캐시 기반 연합학습)", ja: "IEEE ICDM 2026ワークショップ論文採択 — CI-FL（キャッシュ着想連合学習）", es: "Artículo aceptado en taller IEEE ICDM 2026 — CI-FL (FL inspirado en caché)" },
     description: {
