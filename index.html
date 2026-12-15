@@ -36,7 +36,8 @@
   <link rel="stylesheet" href="css/theme.css">
 
   <!-- Favicon -->
-  <link rel="icon" href="assets/logos/sjjb logos.png" type="image/png">
+  <link rel="icon" type="image/png" href="assets/logos/favicon-light.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" href="assets/logos/favicon-dark.png" media="(prefers-color-scheme: dark)">
 
   <!-- Intro splash (first entry only, per session) -->
   <style>
@@ -48,7 +49,7 @@
     }
     .rp-intro.hidden { opacity: 0; visibility: hidden; }
     .rp-intro__inner { text-align: center; }
-    .rp-intro__logo { width: 56px; height: 56px; margin: 0 auto; object-fit: contain; opacity: 0; filter: grayscale(1) sepia(.5) brightness(1.4); animation: rpFade .8s ease .1s forwards; }
+    .rp-intro__logo { width: 104px; height: auto; margin: 0 auto; object-fit: contain; opacity: 0; filter: grayscale(1) sepia(.5) brightness(1.4); animation: rpFade .8s ease .1s forwards; }
     .rp-intro__name {
       font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 2.8rem;
       color: #f4efe6; margin-top: 22px; letter-spacing: .06em; opacity: 0; animation: rpUp .8s ease .35s forwards;
@@ -69,7 +70,7 @@
   <!-- Intro splash -->
   <div class="rp-intro" id="rpIntro">
     <div class="rp-intro__inner">
-      <img src="assets/logos/sjjb logos.png" alt="" class="rp-intro__logo">
+      <img src="assets/logos/logo-white.png" alt="" class="rp-intro__logo">
       <div class="rp-intro__name">Sunjun Hwang</div>
       <div class="rp-intro__sub">Research<span>Portal</span></div>
       <div class="rp-intro__bar"></div>
@@ -94,7 +95,7 @@
   <nav class="nav">
     <div class="nav__inner">
       <a href="index.html" class="nav__logo">
-        <img src="assets/logos/sjjb logos.png" alt="Logo" class="nav__logo-img"> <span>Research</span><span class="nav__logo-accent">Portal</span>
+        <img src="assets/logos/logo-black.png" alt="Logo" class="nav__logo-img"> <span>Research</span><span class="nav__logo-accent">Portal</span>
       </a>
       <div class="nav__lang">
         <button class="lang-btn lang-btn--active" data-lang="en">EN</button>

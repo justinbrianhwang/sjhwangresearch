@@ -16,7 +16,7 @@ const PROJECTS = [
     progress: 30,
     status: "active",
     startDate: "2026-03",
-    teamLogos: ["assets/logos/sjjb logos.png"],
+    teamLogos: ["assets/logos/logo-black.png"],
     tags: ["AI Safety", "Value Alignment", "Moral Reasoning", "Ethics", "Agent Decision-Making"],
   },
   {
@@ -30,7 +30,7 @@ const PROJECTS = [
     progress: 30,
     status: "active",
     startDate: "2026",
-    teamLogos: ["assets/logos/sjjb logos.png"],
+    teamLogos: ["assets/logos/logo-black.png"],
     tags: ["Fault Injection", "DNN Recovery", "Logit Calibration", "Reliability"],
   },
   {
@@ -44,7 +44,7 @@ const PROJECTS = [
     progress: 25,
     status: "active",
     startDate: "2026",
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/RAISE LAB_current research.png", "assets/logos/MPS LAB_current research.webp"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/RAISE LAB_current research.png", "assets/logos/MPS LAB_current research.webp"],
     tags: ["LLM", "Autonomous Driving", "Decision Making", "OpenEMMA", "Multimodal"],
   },
   {
@@ -58,7 +58,7 @@ const PROJECTS = [
     progress: 60,
     status: "active",
     startDate: "2026",
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/RAISE LAB_current research.png", "assets/logos/MPS LAB_current research.webp"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/RAISE LAB_current research.png", "assets/logos/MPS LAB_current research.webp"],
     tags: ["LLM", "Autonomous Driving", "Benchmark", "Authority Recognition", "Safety"],
   },
   {
@@ -72,7 +72,7 @@ const PROJECTS = [
     progress: 5,
     status: "active",
     startDate: "2026",
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/RAISE LAB_current research.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/RAISE LAB_current research.png"],
     tags: ["Vision-Language", "Autonomous Driving", "Robustness", "Error Propagation", "Diagnosis"],
   },
   {
@@ -86,7 +86,7 @@ const PROJECTS = [
     progress: 20,
     status: "active",
     startDate: "2025",
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/RAISE LAB_current research.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/RAISE LAB_current research.png"],
     tags: ["Quantum ML", "VQC", "Hybrid Network", "PennyLane"],
   },
   {
@@ -100,7 +100,7 @@ const PROJECTS = [
     progress: 2,
     status: "active",
     startDate: "2026",
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png", "assets/logos/Permillion Logos.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png", "assets/logos/Permillion Logos.png"],
     tags: ["Mamba", "State Space Model", "Autonomous Driving", "Sequence Modeling", "End-to-End"],
   },
   {
@@ -114,7 +114,7 @@ const PROJECTS = [
     progress: 5,
     status: "active",
     startDate: "2026",
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/Permillion Logos.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/Permillion Logos.png"],
     tags: ["TDA", "Drug Discovery", "Molecular Design", "Persistent Homology", "Cheminformatics"],
   },
   {
@@ -128,7 +128,7 @@ const PROJECTS = [
     progress: 0,
     status: "planning",
     startDate: "2026",
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/Permillion Logos.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/Permillion Logos.png"],
     tags: ["TDA", "Generative AI", "Adversarial Attack", "Detection", "Security"],
   },
 ];

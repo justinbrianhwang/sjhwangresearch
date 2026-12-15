@@ -14,7 +14,7 @@ const PAST_PROJECTS = [
     },
     year: "2026",
     outcome: { en: "Accepted at TrustFL-SIS 2026 @ IEEE ICDM 2026 (CI-FL)", ko: "TrustFL-SIS 2026 @ IEEE ICDM 2026 채택 (CI-FL)", ja: "TrustFL-SIS 2026 @ IEEE ICDM 2026採択（CI-FL）", es: "Aceptado en TrustFL-SIS 2026 @ IEEE ICDM 2026 (CI-FL)" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/Permillion Logos.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/Permillion Logos.png"],
     tags: ["Federated Learning", "Cache Memory", "Client Selection", "Communication Efficiency", "IEEE ICDM 2026"],
   },
   {
@@ -27,7 +27,7 @@ const PAST_PROJECTS = [
     },
     year: "2026",
     outcome: { en: "Accepted at IEEE COINS 2026 (H2C)", ko: "IEEE COINS 2026 채택 (H2C)", ja: "IEEE COINS 2026採択（H2C）", es: "Aceptado en IEEE COINS 2026 (H2C)" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/Permillion Logos.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/Permillion Logos.png"],
     tags: ["TDA", "Medical Data", "Topological Analysis", "Healthcare", "Cancer Data", "Biosignal"],
   },
   {
@@ -40,7 +40,7 @@ const PAST_PROJECTS = [
     },
     year: "2026",
     outcome: { en: "Accepted at ICUFN 2026 (AdaFed)", ko: "ICUFN 2026 채택 (AdaFed)", ja: "ICUFN 2026採択（AdaFed）", es: "Aceptado en ICUFN 2026 (AdaFed)" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/Permillion Logos.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/Permillion Logos.png"],
     tags: ["Federated Learning", "Heterogeneous Models", "Autonomous Driving", "ICUFN 2026"],
   },
   {
@@ -53,7 +53,7 @@ const PAST_PROJECTS = [
     },
     year: "2026",
     outcome: { en: "Completed (Undergraduate Research Course)", ko: "완료 (학부 연구 수업)", ja: "完了（学部研究授業）", es: "Completado (Curso de investigación de pregrado)" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Federated Learning", "TCP", "Autonomous Driving", "Carla", "Homogeneous FL"],
   },
   {
@@ -66,7 +66,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Completed", ko: "완료", ja: "完了", es: "Completado" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Side-Channel Attack", "Security", "Model Comparison", "Hardware"],
   },
   {
@@ -79,7 +79,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Completed", ko: "완료", ja: "完了", es: "Completado" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Quantum", "GNN", "Mathematical Analysis", "Theory"],
   },
   {
@@ -92,7 +92,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Published at KIIT Conference 2025", ko: "KIIT Conference 2025 발표", ja: "KIIT Conference 2025発表", es: "Publicado en KIIT Conference 2025" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Adversarial Attack", "ViT", "Robustness"],
   },
   {
@@ -105,7 +105,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Published at KIIT Conference 2025", ko: "KIIT Conference 2025 발표", ja: "KIIT Conference 2025発表", es: "Publicado en KIIT Conference 2025" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Signal Processing", "Deep Learning", "Denoising"],
   },
   {
@@ -118,7 +118,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Published at KSII Conference 2025", ko: "KSII Conference 2025 발표", ja: "KSII Conference 2025発表", es: "Publicado en KSII Conference 2025" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Quantum ML", "Medical AI", "Hybrid Network"],
   },
   {
@@ -131,7 +131,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Published at KICS Conference 2025", ko: "KICS Conference 2025 발표", ja: "KICS Conference 2025発表", es: "Publicado en KICS Conference 2025" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Federated Learning", "Adversarial Defense", "Knowledge Distillation"],
   },
   {
@@ -144,7 +144,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Published at KIIT Conference 2025, Outstanding Paper Award", ko: "KIIT Conference 2025 발표, 우수논문상 수상", ja: "KIIT Conference 2025発表、優秀論文賞受賞", es: "Publicado en KIIT Conference 2025, Premio de artículo destacado" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Federated Learning", "Medical AI", "Knowledge Distillation"],
   },
   {
@@ -157,7 +157,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Published in JKICS 2026 (Journal)", ko: "JKICS 2026 저널 게재", ja: "JKICS 2026ジャーナル掲載", es: "Publicado en JKICS 2026 (Revista)" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Quantum", "BB84", "Military Network", "PennyLane"],
   },
   {
@@ -170,7 +170,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Published in KIIT-JICS 2026", ko: "KIIT-JICS 2026 게재", ja: "KIIT-JICS 2026掲載", es: "Publicado en KIIT-JICS 2026" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Quantum", "Adversarial Attack", "Diffusion Model"],
   },
   {
@@ -183,7 +183,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Accepted at IEEE ICAIIC 2026", ko: "IEEE ICAIIC 2026 채택", ja: "IEEE ICAIIC 2026採択", es: "Aceptado en IEEE ICAIIC 2026" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png", "assets/logos/Permillion Logos.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png", "assets/logos/Permillion Logos.png"],
     tags: ["Wireless", "AMC", "Adversarial Attack", "IEEE"],
   },
   {
@@ -196,7 +196,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Accepted at KCS 2026", ko: "KCS 2026 채택", ja: "KCS 2026採択", es: "Aceptado en KCS 2026" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["FPGA", "Voice Detection", "Hardware"],
   },
   {
@@ -209,7 +209,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Accepted at KICS 2026", ko: "KICS 2026 채택", ja: "KICS 2026採択", es: "Aceptado en KICS 2026" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Fault Injection", "DNN Recovery", "Calibration"],
   },
   {
@@ -222,7 +222,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Completed (with COREX)", ko: "완료 (COREX 협업)", ja: "完了（COREX協業）", es: "Completado (con COREX)" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png", "assets/logos/Corex logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png", "assets/logos/Corex logo.png"],
     tags: ["Aquaponics", "Computer Vision", "IoT", "Real-time Monitoring"],
   },
   {
@@ -235,7 +235,7 @@ const PAST_PROJECTS = [
     },
     year: "2025",
     outcome: { en: "Completed (with Dept. of Dental Hygiene)", ko: "완료 (치위생학과 협업)", ja: "完了（歯科衛生学科協業）", es: "Completado (con Depto. de Higiene Dental)" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Hand Pose Estimation", "Mobile App", "Dental Hygiene", "AI"],
   },
   {
@@ -248,7 +248,7 @@ const PAST_PROJECTS = [
     },
     year: "2024",
     outcome: { en: "Completed", ko: "완료", ja: "完了", es: "Completado" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/Korea it academi.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/Korea it academi.png"],
     tags: ["Time Series", "Prediction", "Weather Data", "Energy"],
   },
   {
@@ -261,7 +261,7 @@ const PAST_PROJECTS = [
     },
     year: "2024",
     outcome: { en: "Completed", ko: "완료", ja: "完了", es: "Completado" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/RAISE LAB_current research.png", "assets/logos/dhsoft logo Project.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/RAISE LAB_current research.png", "assets/logos/dhsoft logo Project.png", "assets/logos/yonsei logo.png"],
     tags: ["OCR", "LLM", "Medical Document", "NLP"],
   },
   {
@@ -274,7 +274,7 @@ const PAST_PROJECTS = [
     },
     year: "2024",
     outcome: { en: "Completed → Follow-up accepted at KCS 2026", ko: "완료 → 후속 연구 KCS 2026 채택", ja: "完了 → 後続研究KCS 2026採択", es: "Completado → Seguimiento aceptado en KCS 2026" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Voice Analysis", "Risk Detection", "Audio Classification"],
   },
   {
@@ -287,7 +287,7 @@ const PAST_PROJECTS = [
     },
     year: "2024",
     outcome: { en: "Completed", ko: "완료", ja: "完了", es: "Completado" },
-    teamLogos: ["assets/logos/sjjb logos.png", "assets/logos/yonsei logo.png"],
+    teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["LLM", "Search Optimization", "NLP", "UX"],
   },
 ];
