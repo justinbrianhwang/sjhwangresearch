@@ -38,6 +38,7 @@ const COLLABORATIONS = [
     members: [
       { name: { en: "Prof. Aviral Shrivastava", ko: "Aviral Shrivastava 교수님" }, role: { en: "Advisor", ko: "지도교수", ja: "指導教授", es: "Asesor" } },
       { name: { en: "Kaustubh Harapanahalli", ko: "Kaustubh Harapanahalli" }, role: { en: "Researcher", ko: "연구원", ja: "研究員", es: "Investigador" } },
+      { name: { en: "Edward Andert", ko: "Edward Andert" }, role: { en: "Researcher", ko: "연구원", ja: "研究員", es: "Investigador" } },
     ],
     topics: ["Autonomous Driving", "LLM", "Mobile Systems"],
   },
