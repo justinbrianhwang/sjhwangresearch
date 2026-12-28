@@ -6,6 +6,15 @@
 const PUBLICATIONS = [
   {
     year: "2026",
+    title: "Feasibility and Usability of a 3D-Printed Periodontal Instrumentation Practice Aid and an AI-Based Hand Posture Feedback Application in Dental Hygiene Students: A Pilot Study",
+    authors: "",
+    venue: "Journal of Dental Hygiene Science, Vol. 26, No. 4",
+    type: "Journal",
+    status: "Accepted",
+    links: [],
+  },
+  {
+    year: "2026",
     title: "Robustness Analysis of Confidence-Based Adaptive Sensor Fusion: Implementation and In-Depth Evaluation on CARLA InterFuser",
     authors: "Yunseok Choi, Sunjun Hwang",
     venue: "Proceedings of KIIT Fall Conference, 2026 (Outstanding Paper Award, Silver Prize)",

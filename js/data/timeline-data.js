@@ -17,6 +17,17 @@ const TIMELINE_EVENTS = [
     tags: ["Education", "Language Study", "ILSC", "Vancouver"],
   },
   {
+    date: "2026 Dec",
+    title: { en: "Journal Paper Accepted — Journal of Dental Hygiene Science", ko: "학술지 논문 게재 승인 — 치위생과학회지", ja: "学術誌論文採択 — Journal of Dental Hygiene Science", es: "Artículo aceptado en Journal of Dental Hygiene Science" },
+    description: {
+      en: "\"Feasibility and Usability of a 3D-Printed Periodontal Instrumentation Practice Aid and an AI-Based Hand Posture Feedback Application in Dental Hygiene Students: A Pilot Study\" was accepted for publication in the Journal of Dental Hygiene Science (Vol. 26, No. 4). The study evaluates the AI-based hand posture feedback app built with the Department of Dental Hygiene.",
+      ko: "「Feasibility and Usability of a 3D-Printed Periodontal Instrumentation Practice Aid and an AI-Based Hand Posture Feedback Application in Dental Hygiene Students: A Pilot Study」 논문이 치위생과학회지(Journal of Dental Hygiene Science) 26권 4호 게재가 확정되었습니다. 치위생학과와 함께 개발한 AI 기반 손 자세 피드백 앱을 평가한 연구입니다.",
+      ja: "「Feasibility and Usability of a 3D-Printed Periodontal Instrumentation Practice Aid and an AI-Based Hand Posture Feedback Application in Dental Hygiene Students: A Pilot Study」がJournal of Dental Hygiene Science（第26巻第4号）に掲載決定しました。歯科衛生学科と共同開発したAI基盤の手の姿勢フィードバックアプリを評価した研究です。",
+      es: "\"Feasibility and Usability of a 3D-Printed Periodontal Instrumentation Practice Aid and an AI-Based Hand Posture Feedback Application in Dental Hygiene Students: A Pilot Study\" fue aceptado para su publicación en el Journal of Dental Hygiene Science (Vol. 26, N.º 4). El estudio evalúa la app de retroalimentación de postura de manos basada en IA desarrollada con el Departamento de Higiene Dental."
+    },
+    tags: ["Publication", "Journal", "Dental Hygiene", "Hand Pose Estimation", "AI"],
+  },
+  {
     date: "2026 Nov",
     title: { en: "KIIT Outstanding Paper Award — Silver Prize (3rd)", ko: "KIIT 우수논문상 은상 수상 (3회차)", ja: "KIIT優秀論文賞 銀賞受賞（3回目）", es: "Premio KIIT artículo destacado — Medalla de plata (3ro)" },
     description: {

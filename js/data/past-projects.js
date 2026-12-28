@@ -234,7 +234,7 @@ const PAST_PROJECTS = [
       es: "Aplicación móvil desarrollada en colaboración con el Departamento de Higiene Dental que utiliza estimación de postura de manos basada en IA para evaluar si la postura de la mano del usuario es correcta durante la práctica de higiene dental. Incluye seguimiento del tiempo de práctica y retroalimentación sobre la precisión de la postura."
     },
     year: "2025",
-    outcome: { en: "Completed (with Dept. of Dental Hygiene)", ko: "완료 (치위생학과 협업)", ja: "完了（歯科衛生学科協業）", es: "Completado (con Depto. de Higiene Dental)" },
+    outcome: { en: "Completed (with Dept. of Dental Hygiene) · Paper accepted to Journal of Dental Hygiene Science (2026)", ko: "완료 (치위생학과 협업) · 치위생과학회지 논문 게재 승인 (2026)", ja: "完了（歯科衛生学科協業）· Journal of Dental Hygiene Science 論文採択（2026）", es: "Completado (con Depto. de Higiene Dental) · Artículo aceptado en Journal of Dental Hygiene Science (2026)" },
     teamLogos: ["assets/logos/logo-black.png", "assets/logos/yonsei logo.png"],
     tags: ["Hand Pose Estimation", "Mobile App", "Dental Hygiene", "AI"],
   },
