@@ -7,7 +7,7 @@ const PUBLICATIONS = [
   {
     year: "2026",
     title: "Feasibility and Usability of a 3D-Printed Periodontal Instrumentation Practice Aid and an AI-Based Hand Posture Feedback Application in Dental Hygiene Students: A Pilot Study",
-    authors: "",
+    authors: "So Jung Mun, Dajeong Lee, Ayoung Kim, Jiyun Lee, Sunjun Hwang, Hyejin Park, Hyein Song",
     venue: "Journal of Dental Hygiene Science, Vol. 26, No. 4",
     type: "Journal",
     status: "Accepted",
